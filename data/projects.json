@@ -1,11 +1,32 @@
 {
   "projects": [
     {
+      "id": 1839759,
+      "name": "Cooking Assistant",
+      "slug": "cooking-assistant",
+      "url": "https://www.curseforge.com/wow/addons/cooking-assistant",
+      "downloads": null
+    },
+    {
       "id": 1838346,
       "name": "Engineering Assistant",
       "slug": "engineering-assistant",
       "url": "https://www.curseforge.com/wow/addons/engineering-assistant",
       "downloads": 34
+    },
+    {
+      "id": 1840096,
+      "name": "First Aid Assistant",
+      "slug": "first-aid-assistant",
+      "url": "https://www.curseforge.com/wow/addons/first-aid-assistant",
+      "downloads": null
+    },
+    {
+      "id": 1839968,
+      "name": "Fishing Assistant",
+      "slug": "fishing-assistant",
+      "url": "https://www.curseforge.com/wow/addons/fishing-assistant",
+      "downloads": null
     },
     {
       "id": 1837829,
@@ -27,27 +48,6 @@
       "slug": "talent-path",
       "url": "https://www.curseforge.com/wow/addons/talent-path",
       "downloads": 22
-    },
-    {
-      "id": 1839759,
-      "name": "Cooking Assistant",
-      "slug": "cooking-assistant",
-      "url": "https://www.curseforge.com/wow/addons/cooking-assistant",
-      "downloads": null
-    },
-    {
-      "id": 1839968,
-      "name": "Fishing Assistant",
-      "slug": "fishing-assistant",
-      "url": "https://www.curseforge.com/wow/addons/fishing-assistant",
-      "downloads": null
-    },
-    {
-      "id": 1840096,
-      "name": "First Aid Assistant",
-      "slug": "first-aid-assistant",
-      "url": "https://www.curseforge.com/wow/addons/first-aid-assistant",
-      "downloads": null
     },
     {
       "id": 1840846,
