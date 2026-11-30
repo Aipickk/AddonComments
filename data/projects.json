@@ -48,6 +48,34 @@
       "slug": "first-aid-assistant",
       "url": "https://www.curseforge.com/wow/addons/first-aid-assistant",
       "downloads": null
+    },
+    {
+      "id": 1840846,
+      "name": "Skinning Assistant",
+      "slug": "skinning-assistant",
+      "url": "https://www.curseforge.com/wow/addons/skinning-assistant",
+      "downloads": null
+    },
+    {
+      "id": 1841934,
+      "name": "Mining Assistant",
+      "slug": "mining-assistant",
+      "url": "https://www.curseforge.com/wow/addons/mining-assistant",
+      "downloads": null
+    },
+    {
+      "id": 1842219,
+      "name": "Step By Step",
+      "slug": "step-by-step",
+      "url": "https://www.curseforge.com/wow/addons/step-by-step",
+      "downloads": null
+    },
+    {
+      "id": 1842341,
+      "name": "Gold Rush",
+      "slug": "gold-rush",
+      "url": "https://www.curseforge.com/wow/addons/gold-rush",
+      "downloads": null
     }
   ]
 }
