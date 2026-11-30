@@ -1,0 +1,40 @@
+{
+  "projects": [
+    {
+      "id": 1838346,
+      "name": "Engineering Assistant",
+      "slug": "engineering-assistant",
+      "url": "https://www.curseforge.com/wow/addons/engineering-assistant",
+      "downloads": 34,
+      "commentCount": 0,
+      "comments": []
+    },
+    {
+      "id": 1837829,
+      "name": "Hunter Ready",
+      "slug": "hunter-ready",
+      "url": "https://www.curseforge.com/wow/addons/hunter-ready",
+      "downloads": 26,
+      "commentCount": 0,
+      "comments": []
+    },
+    {
+      "id": 1837678,
+      "name": "Leatherworking Assistant",
+      "slug": "leatherworking-assistant",
+      "url": "https://www.curseforge.com/wow/addons/leatherworking-assistant",
+      "downloads": 71,
+      "commentCount": 0,
+      "comments": []
+    },
+    {
+      "id": 1837728,
+      "name": "Talent Path",
+      "slug": "talent-path",
+      "url": "https://www.curseforge.com/wow/addons/talent-path",
+      "downloads": 21,
+      "commentCount": 0,
+      "comments": []
+    }
+  ]
+}
