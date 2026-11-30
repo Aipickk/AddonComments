@@ -67,14 +67,64 @@ def comments(pid):
         time.sleep(1)
 
 
+def known_projects():
+    """Projects already seen (data/projects.json, data/comments.json).
+
+    Projets déjà vus, utilisés si la page de membre est bloquée.
+    """
+    known = {}
+    for name in ("comments.json", "projects.json"):
+        path = DATA / name
+        if not path.exists():
+            continue
+        try:
+            items = json.loads(path.read_text("utf-8")).get("projects") or []
+        except ValueError:
+            continue
+        for p in items:
+            if p.get("id"):
+                known.setdefault(int(p["id"]), {k: p.get(k) for k in ("id", "name", "slug", "url", "downloads")})
+    return known
+
+
 def main():
     DATA.mkdir(exist_ok=True)
     now = datetime.now(timezone.utc)
-    result = []
-    for p in projects():
-        c, total = comments(p["id"])
-        result.append({**p, "commentCount": total, "comments": c})
+    errors = []
+    known = known_projects()
+    try:
+        listed = projects()
+        source = "member page"
+        for p in listed:
+            known[p["id"]] = p
+    except Exception as e:  # noqa: BLE001
+        errors.append(f"member page: {e}")
+        source = "known projects (member page blocked)"
+    print(f"projects from {source}: {len(known)}")
+
+    old_comments = {}
+    if (DATA / "comments.json").exists():
+        for p in json.loads((DATA / "comments.json").read_text("utf-8")).get("projects") or []:
+            old_comments[p["id"]] = p
+
+    result, fresh = [], 0
+    for p in sorted(known.values(), key=lambda x: x["name"] or ""):
+        try:
+            c, total = comments(p["id"])
+            result.append({**p, "commentCount": total, "comments": c})
+            fresh += 1
+        except Exception as e:  # noqa: BLE001
+            errors.append(f'{p["slug"]}: {e}')
+            old = old_comments.get(p["id"])
+            if old:
+                result.append(old)
         time.sleep(1)
+
+    (DATA / "projects.json").write_text(json.dumps({"projects": list(known.values())}, ensure_ascii=False, indent=2) + "\n", "utf-8")
+    for e in errors:
+        print("ERROR", e)
+    if fresh == 0:
+        raise SystemExit("CurseForge refused every request")
 
     comments_path = DATA / "comments.json"
     new_text = json.dumps({"projects": result}, ensure_ascii=False, indent=2) + "\n"
