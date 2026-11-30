@@ -1,0 +1,34 @@
+name: Fetch CurseForge comments
+
+on:
+  schedule:
+    - cron: "23 * * * *"   # every hour / toutes les heures
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [fetch.py, .github/workflows/fetch.yml]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch comments
+        run: python3 fetch.py
+      - name: Commit if changed
+        run: |
+          git add data
+          if git diff --cached --quiet; then
+            echo "Nothing to commit"
+          else
+            git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Update CurseForge comments"
+            git push
+          fi
