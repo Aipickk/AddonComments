@@ -6,7 +6,8 @@ Every hour, a GitHub Actions workflow reads the public CurseForge comments of ev
 
 - `data/comments.json`: every CurseForge project with its comments.
 - `data/github.json`: every GitHub repository with its latest issues and comments. It is updated when something changes, and at least once a day.
-- `data/status.json`: time of the last check, comment and download counts per project. It is updated when something changes, and at least once a day.
+- `data/status.json`: time of the last check, comment and download counts per project. It is updated when something changes, and at least once a day. Its `errors` list says what CurseForge refused during the last check.
+- `data/projects.json`: every CurseForge project already seen (id, name, slug, link). When CurseForge blocks its member page, the comments of these projects are still read; a new project can be added here by hand with its CurseForge project ID.
 
 To report a bug or suggest an idea, please use the GitHub issues of the addon itself.
 
@@ -18,6 +19,7 @@ Toutes les heures, un workflow GitHub Actions lit les commentaires CurseForge pu
 
 - `data/comments.json` : chaque projet CurseForge avec ses commentaires.
 - `data/github.json` : chaque dépôt GitHub avec ses dernières fiches et ses derniers commentaires. Il est mis à jour quand quelque chose change, et au moins une fois par jour.
-- `data/status.json` : heure de la dernière vérification, nombre de commentaires et de téléchargements par projet. Il est mis à jour quand quelque chose change, et au moins une fois par jour.
+- `data/status.json` : heure de la dernière vérification, nombre de commentaires et de téléchargements par projet. Il est mis à jour quand quelque chose change, et au moins une fois par jour. Sa liste `errors` indique ce que CurseForge a refusé lors de la dernière vérification.
+- `data/projects.json` : chaque projet CurseForge déjà vu (identifiant, nom, slug, lien). Quand CurseForge bloque sa page de membre, les commentaires de ces projets sont quand même lus ; un nouveau projet peut y être ajouté à la main avec son identifiant de projet CurseForge (Project ID).
 
 Pour signaler un bug ou proposer une idée, utilisez les issues GitHub de l'addon concerné.

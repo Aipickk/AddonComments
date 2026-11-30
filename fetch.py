@@ -114,7 +114,10 @@ def main():
             result.append({**p, "commentCount": total, "comments": c})
             fresh += 1
         except Exception as e:  # noqa: BLE001
-            errors.append(f'{p["slug"]}: {e}')
+            if "404" in str(e):
+                errors.append(f'{p["slug"]}: not public yet (404)')
+            else:
+                errors.append(f'{p["slug"]}: {e}')
             old = old_comments.get(p["id"])
             if old:
                 result.append(old)
@@ -138,10 +141,11 @@ def main():
     last_change = now.isoformat(timespec="seconds") if changed else old_status.get("lastChange")
     same_day = (old_status.get("checkedAt") or "")[:10] == now.date().isoformat()
     # status.json is rewritten when something changed, or once a day (keeps the repo active).
-    if changed or not same_day:
+    if changed or not same_day or old_status.get("errors", []) != errors:
         status = {
             "checkedAt": now.isoformat(timespec="seconds"),
             "lastChange": last_change,
+            "errors": errors,
             "projects": {p["slug"]: {"comments": p["commentCount"], "downloads": p["downloads"]} for p in result},
         }
         status_path.write_text(json.dumps(status, ensure_ascii=False, indent=2) + "\n", "utf-8")
