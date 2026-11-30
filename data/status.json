@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-11-30T09:32:05+00:00",
-  "lastChange": "2026-11-30T09:32:05+00:00",
+  "checkedAt": "2026-11-30T11:30:11+00:00",
+  "lastChange": "2026-11-30T11:30:11+00:00",
   "projects": {
     "engineering-assistant": {
       "comments": 0,
@@ -8,15 +8,15 @@
     },
     "hunter-ready": {
       "comments": 0,
-      "downloads": 26
+      "downloads": 27
     },
     "leatherworking-assistant": {
       "comments": 0,
-      "downloads": 71
+      "downloads": 72
     },
     "talent-path": {
       "comments": 0,
-      "downloads": 21
+      "downloads": 22
     }
   }
 }
