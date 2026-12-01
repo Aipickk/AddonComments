@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-01T00:15:52+00:00",
-  "lastChange": "2026-11-30T19:36:43+00:00",
+  "checkedAt": "2026-12-01T14:37:04+00:00",
+  "lastChange": "2026-12-01T14:37:04+00:00",
   "repos": {
     "CookingAssistant": {
       "url": "https://github.com/Aipickk/CookingAssistant",
@@ -24,6 +24,11 @@
     },
     "GoldRush": {
       "url": "https://github.com/Aipickk/GoldRush",
+      "issues": [],
+      "comments": []
+    },
+    "HerbalismAssistant": {
+      "url": "https://github.com/Aipickk/HerbalismAssistant",
       "issues": [],
       "comments": []
     },
