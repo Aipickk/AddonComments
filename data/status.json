@@ -1,13 +1,16 @@
 {
-  "checkedAt": "2026-12-02T14:46:16+00:00",
-  "lastChange": "2026-12-02T14:46:16+00:00",
+  "checkedAt": "2026-12-02T17:23:22+00:00",
+  "lastChange": "2026-12-02T17:23:22+00:00",
   "errors": [
     "member page: HTTP Error 403: Forbidden",
-    "blacksmithing-assistant: not public yet (404)",
     "enchanting-assistant: not public yet (404)"
   ],
   "projects": {
     "alchemy-assistant": {
+      "comments": 0,
+      "downloads": null
+    },
+    "blacksmithing-assistant": {
       "comments": 0,
       "downloads": null
     },

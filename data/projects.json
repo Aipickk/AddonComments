@@ -1,6 +1,13 @@
 {
   "projects": [
     {
+      "id": 1844745,
+      "name": "Alchemy Assistant",
+      "slug": "alchemy-assistant",
+      "url": "https://www.curseforge.com/wow/addons/alchemy-assistant",
+      "downloads": null
+    },
+    {
       "id": 1839759,
       "name": "Cooking Assistant",
       "slug": "cooking-assistant",
@@ -33,6 +40,13 @@
       "name": "Gold Rush",
       "slug": "gold-rush",
       "url": "https://www.curseforge.com/wow/addons/gold-rush",
+      "downloads": null
+    },
+    {
+      "id": 1844482,
+      "name": "Herbalism Assistant",
+      "slug": "herbalism-assistant",
+      "url": "https://www.curseforge.com/wow/addons/herbalism-assistant",
       "downloads": null
     },
     {
@@ -71,32 +85,18 @@
       "downloads": null
     },
     {
-      "id": 1837728,
-      "name": "Talent Path",
-      "slug": "talent-path",
-      "url": "https://www.curseforge.com/wow/addons/talent-path",
-      "downloads": 22
-    },
-    {
-      "id": 1844482,
-      "name": "Herbalism Assistant",
-      "slug": "herbalism-assistant",
-      "url": "https://www.curseforge.com/wow/addons/herbalism-assistant",
-      "downloads": null
-    },
-    {
-      "id": 1844745,
-      "name": "Alchemy Assistant",
-      "slug": "alchemy-assistant",
-      "url": "https://www.curseforge.com/wow/addons/alchemy-assistant",
-      "downloads": null
-    },
-    {
       "id": 1845423,
       "name": "Tailoring Assistant",
       "slug": "tailoring-assistant",
       "url": "https://www.curseforge.com/wow/addons/tailoring-assistant",
       "downloads": null
+    },
+    {
+      "id": 1837728,
+      "name": "Talent Path",
+      "slug": "talent-path",
+      "url": "https://www.curseforge.com/wow/addons/talent-path",
+      "downloads": 22
     },
     {
       "id": 1846331,
