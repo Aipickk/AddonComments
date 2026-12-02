@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-01T21:24:52+00:00",
-  "lastChange": "2026-12-01T21:24:52+00:00",
+  "checkedAt": "2026-12-02T00:01:55+00:00",
+  "lastChange": "2026-12-02T00:01:55+00:00",
   "repos": {
     "AlchemyAssistant": {
       "url": "https://github.com/Aipickk/AlchemyAssistant",
@@ -9,6 +9,11 @@
     },
     "CookingAssistant": {
       "url": "https://github.com/Aipickk/CookingAssistant",
+      "issues": [],
+      "comments": []
+    },
+    "EnchantingAssistant": {
+      "url": "https://github.com/Aipickk/EnchantingAssistant",
       "issues": [],
       "comments": []
     },
