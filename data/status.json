@@ -1,15 +1,16 @@
 {
-  "checkedAt": "2026-12-02T11:40:19+00:00",
-  "lastChange": "2026-12-01T11:38:47+00:00",
+  "checkedAt": "2026-12-02T14:46:16+00:00",
+  "lastChange": "2026-12-02T14:46:16+00:00",
   "errors": [
     "member page: HTTP Error 403: Forbidden",
-    "alchemy-assistant: not public yet (404)",
     "blacksmithing-assistant: not public yet (404)",
-    "enchanting-assistant: not public yet (404)",
-    "herbalism-assistant: not public yet (404)",
-    "tailoring-assistant: not public yet (404)"
+    "enchanting-assistant: not public yet (404)"
   ],
   "projects": {
+    "alchemy-assistant": {
+      "comments": 0,
+      "downloads": null
+    },
     "cooking-assistant": {
       "comments": 0,
       "downloads": null
@@ -30,6 +31,10 @@
       "comments": 0,
       "downloads": null
     },
+    "herbalism-assistant": {
+      "comments": 0,
+      "downloads": null
+    },
     "hunter-ready": {
       "comments": 0,
       "downloads": 27
@@ -47,6 +52,10 @@
       "downloads": null
     },
     "step-by-step": {
+      "comments": 0,
+      "downloads": null
+    },
+    "tailoring-assistant": {
       "comments": 0,
       "downloads": null
     },

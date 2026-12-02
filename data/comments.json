@@ -1,6 +1,15 @@
 {
   "projects": [
     {
+      "id": 1844745,
+      "name": "Alchemy Assistant",
+      "slug": "alchemy-assistant",
+      "url": "https://www.curseforge.com/wow/addons/alchemy-assistant",
+      "downloads": null,
+      "commentCount": 0,
+      "comments": []
+    },
+    {
       "id": 1839759,
       "name": "Cooking Assistant",
       "slug": "cooking-assistant",
@@ -46,6 +55,15 @@
       "comments": []
     },
     {
+      "id": 1844482,
+      "name": "Herbalism Assistant",
+      "slug": "herbalism-assistant",
+      "url": "https://www.curseforge.com/wow/addons/herbalism-assistant",
+      "downloads": null,
+      "commentCount": 0,
+      "comments": []
+    },
+    {
       "id": 1837829,
       "name": "Hunter Ready",
       "slug": "hunter-ready",
@@ -86,6 +104,15 @@
       "name": "Step By Step",
       "slug": "step-by-step",
       "url": "https://www.curseforge.com/wow/addons/step-by-step",
+      "downloads": null,
+      "commentCount": 0,
+      "comments": []
+    },
+    {
+      "id": 1845423,
+      "name": "Tailoring Assistant",
+      "slug": "tailoring-assistant",
+      "url": "https://www.curseforge.com/wow/addons/tailoring-assistant",
       "downloads": null,
       "commentCount": 0,
       "comments": []
