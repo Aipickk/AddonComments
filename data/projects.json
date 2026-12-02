@@ -8,6 +8,13 @@
       "downloads": null
     },
     {
+      "id": 1846444,
+      "name": "Blacksmithing Assistant",
+      "slug": "blacksmithing-assistant",
+      "url": "https://www.curseforge.com/wow/addons/blacksmithing-assistant",
+      "downloads": null
+    },
+    {
       "id": 1839759,
       "name": "Cooking Assistant",
       "slug": "cooking-assistant",
@@ -103,13 +110,6 @@
       "name": "Enchanting Assistant",
       "slug": "enchanting-assistant",
       "url": "https://www.curseforge.com/wow/addons/enchanting-assistant",
-      "downloads": null
-    },
-    {
-      "id": 1846444,
-      "name": "Blacksmithing Assistant",
-      "slug": "blacksmithing-assistant",
-      "url": "https://www.curseforge.com/wow/addons/blacksmithing-assistant",
       "downloads": null
     }
   ]
