@@ -1,9 +1,8 @@
 {
-  "checkedAt": "2026-12-03T01:20:14+00:00",
-  "lastChange": "2026-12-02T17:23:22+00:00",
+  "checkedAt": "2026-12-03T10:07:18+00:00",
+  "lastChange": "2026-12-03T10:07:18+00:00",
   "errors": [
-    "member page: HTTP Error 403: Forbidden",
-    "enchanting-assistant: not public yet (404)"
+    "member page: HTTP Error 403: Forbidden"
   ],
   "projects": {
     "alchemy-assistant": {
@@ -15,6 +14,10 @@
       "downloads": null
     },
     "cooking-assistant": {
+      "comments": 0,
+      "downloads": null
+    },
+    "enchanting-assistant": {
       "comments": 0,
       "downloads": null
     },
