@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-04T21:15:28+00:00",
-  "lastChange": "2026-12-04T21:15:28+00:00",
+  "checkedAt": "2026-12-04T22:15:50+00:00",
+  "lastChange": "2026-12-04T22:15:50+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
@@ -13,19 +13,19 @@
     },
     "blacksmithing-assistant": {
       "comments": 0,
-      "downloads": 46
+      "downloads": 47
     },
     "cooking-assistant": {
       "comments": 0,
-      "downloads": 88
+      "downloads": 90
     },
     "enchanting-assistant": {
       "comments": 0,
-      "downloads": 40
+      "downloads": 41
     },
     "engineering-assistant": {
       "comments": 0,
-      "downloads": 125
+      "downloads": 126
     },
     "first-aid-assistant": {
       "comments": 0,
@@ -41,7 +41,7 @@
     },
     "herbalism-assistant": {
       "comments": 0,
-      "downloads": 36
+      "downloads": 37
     },
     "leatherworking-assistant": {
       "comments": 0,
@@ -49,11 +49,11 @@
     },
     "mining-assistant": {
       "comments": 0,
-      "downloads": 117
+      "downloads": 120
     },
     "skinning-assistant": {
       "comments": 0,
-      "downloads": 150
+      "downloads": 151
     },
     "step-by-step": {
       "comments": 0,
@@ -65,7 +65,7 @@
     },
     "talent-path": {
       "comments": 0,
-      "downloads": 89
+      "downloads": 90
     }
   }
 }
