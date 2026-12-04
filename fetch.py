@@ -8,6 +8,7 @@ Writes / écrit :
   data/status.json    - last check time and per-project counts
 """
 import json
+import os
 import re
 import sys
 import time
@@ -67,6 +68,35 @@ def comments(pid):
         time.sleep(1)
 
 
+API = "https://api.curseforge.com/v1"
+
+
+def api_download_counts(items, key):
+    """Download counts from the official CurseForge API (needs an API key).
+
+    Nombre de téléchargements depuis l'API officielle de CurseForge (clé
+    d'API dans le secret GitHub CURSEFORGE_API_KEY).
+    """
+    errors = []
+    for p in items:
+        try:
+            req = urllib.request.Request(
+                f"{API}/mods/{p['id']}",
+                headers={"x-api-key": key, "Accept": "application/json", "User-Agent": UA},
+            )
+            with urllib.request.urlopen(req, timeout=30) as r:
+                mod = json.loads(r.read().decode("utf-8")).get("data") or {}
+            if isinstance(mod.get("downloadCount"), (int, float)):
+                p["downloads"] = int(mod["downloadCount"])
+            if mod.get("name"):
+                p["name"] = mod["name"]
+        except Exception as e:  # noqa: BLE001
+            # Never print the key: only the project and the error.
+            errors.append(f'{p.get("slug")}: CurseForge API {getattr(e, "code", "") or type(e).__name__}')
+        time.sleep(0.5)
+    return errors
+
+
 def known_projects():
     """Projects already seen (data/projects.json, data/comments.json).
 
@@ -101,6 +131,17 @@ def main():
         errors.append(f"member page: {e}")
         source = "known projects (member page blocked)"
     print(f"projects from {source}: {len(known)}")
+
+    key = os.environ.get("CURSEFORGE_API_KEY", "").strip()
+    if key:
+        api_errors = api_download_counts(known.values(), key)
+        errors.extend(api_errors)
+        print(f"download counts from the CurseForge API: {len(known) - len(api_errors)}/{len(known)}")
+        if len(api_errors) < len(known):
+            # The member page is only needed for the counts the API now gives.
+            errors = [e for e in errors if not e.startswith("member page:")]
+    else:
+        print("no CURSEFORGE_API_KEY: download counts from the member page only")
 
     old_comments = {}
     if (DATA / "comments.json").exists():
