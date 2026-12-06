@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-06T18:07:55+00:00",
-  "lastChange": "2026-12-06T18:07:55+00:00",
+  "checkedAt": "2026-12-06T19:25:12+00:00",
+  "lastChange": "2026-12-06T19:25:12+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
@@ -17,7 +17,7 @@
     },
     "cooking-assistant": {
       "comments": 0,
-      "downloads": 95
+      "downloads": 96
     },
     "enchanting-assistant": {
       "comments": 0,
@@ -37,7 +37,7 @@
     },
     "gold-rush": {
       "comments": 0,
-      "downloads": 84
+      "downloads": 85
     },
     "herbalism-assistant": {
       "comments": 0,
@@ -45,15 +45,15 @@
     },
     "leatherworking-assistant": {
       "comments": 0,
-      "downloads": 305
+      "downloads": 307
     },
     "mining-assistant": {
       "comments": 0,
-      "downloads": 182
+      "downloads": 183
     },
     "skinning-assistant": {
       "comments": 0,
-      "downloads": 193
+      "downloads": 195
     },
     "step-by-step": {
       "comments": 0,
