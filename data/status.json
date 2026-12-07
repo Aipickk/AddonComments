@@ -1,59 +1,59 @@
 {
-  "checkedAt": "2026-12-07T11:29:19+00:00",
-  "lastChange": "2026-12-07T11:29:19+00:00",
+  "checkedAt": "2026-12-07T13:50:14+00:00",
+  "lastChange": "2026-12-07T13:50:14+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
       "comments": 0,
-      "downloads": 28
+      "downloads": 29
     },
     "hunter-ready": {
       "comments": 0,
-      "downloads": 73
+      "downloads": 76
     },
     "blacksmithing-assistant": {
       "comments": 0,
-      "downloads": 71
+      "downloads": 72
     },
     "cooking-assistant": {
       "comments": 0,
-      "downloads": 98
+      "downloads": 103
     },
     "enchanting-assistant": {
       "comments": 0,
-      "downloads": 125
+      "downloads": 127
     },
     "engineering-assistant": {
       "comments": 0,
-      "downloads": 149
+      "downloads": 155
     },
     "first-aid-assistant": {
       "comments": 0,
-      "downloads": 82
+      "downloads": 84
     },
     "fishing-assistant": {
       "comments": 0,
-      "downloads": 95
+      "downloads": 97
     },
     "gold-rush": {
       "comments": 0,
-      "downloads": 87
+      "downloads": 89
     },
     "herbalism-assistant": {
       "comments": 0,
-      "downloads": 66
+      "downloads": 69
     },
     "leatherworking-assistant": {
       "comments": 0,
-      "downloads": 323
+      "downloads": 327
     },
     "mining-assistant": {
       "comments": 0,
-      "downloads": 195
+      "downloads": 200
     },
     "skinning-assistant": {
       "comments": 0,
-      "downloads": 203
+      "downloads": 208
     },
     "step-by-step": {
       "comments": 0,
@@ -61,11 +61,11 @@
     },
     "tailoring-assistant": {
       "comments": 0,
-      "downloads": 101
+      "downloads": 102
     },
     "talent-path": {
       "comments": 0,
-      "downloads": 91
+      "downloads": 93
     }
   }
 }
