@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-07T05:43:05+00:00",
-  "lastChange": "2026-12-07T05:43:05+00:00",
+  "checkedAt": "2026-12-07T08:08:33+00:00",
+  "lastChange": "2026-12-07T08:08:33+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
@@ -45,11 +45,11 @@
     },
     "leatherworking-assistant": {
       "comments": 0,
-      "downloads": 320
+      "downloads": 321
     },
     "mining-assistant": {
       "comments": 0,
-      "downloads": 192
+      "downloads": 193
     },
     "skinning-assistant": {
       "comments": 0,
