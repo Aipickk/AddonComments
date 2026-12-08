@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-08T13:45:44+00:00",
-  "lastChange": "2026-12-08T13:45:44+00:00",
+  "checkedAt": "2026-12-08T15:28:00+00:00",
+  "lastChange": "2026-12-08T15:28:00+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
@@ -9,7 +9,7 @@
     },
     "hunter-ready": {
       "comments": 0,
-      "downloads": 85
+      "downloads": 86
     },
     "blacksmithing-assistant": {
       "comments": 0,
@@ -21,7 +21,7 @@
     },
     "enchanting-assistant": {
       "comments": 0,
-      "downloads": 157
+      "downloads": 160
     },
     "engineering-assistant": {
       "comments": 0,
@@ -61,7 +61,7 @@
     },
     "tailoring-assistant": {
       "comments": 0,
-      "downloads": 116
+      "downloads": 117
     },
     "talent-path": {
       "comments": 0,
