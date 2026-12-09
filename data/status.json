@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-09T17:01:57+00:00",
-  "lastChange": "2026-12-09T17:01:57+00:00",
+  "checkedAt": "2026-12-09T18:35:24+00:00",
+  "lastChange": "2026-12-09T18:35:24+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
@@ -21,7 +21,7 @@
     },
     "enchanting-assistant": {
       "comments": 0,
-      "downloads": 193
+      "downloads": 195
     },
     "engineering-assistant": {
       "comments": 0,
@@ -53,11 +53,11 @@
     },
     "skinning-assistant": {
       "comments": 0,
-      "downloads": 238
+      "downloads": 239
     },
     "step-by-step": {
       "comments": 0,
-      "downloads": 30
+      "downloads": 31
     },
     "tailoring-assistant": {
       "comments": 0,
