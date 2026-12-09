@@ -26,14 +26,14 @@
       "name": "Cooking Assistant",
       "slug": "cooking-assistant",
       "url": "https://www.curseforge.com/wow/addons/cooking-assistant",
-      "downloads": 115
+      "downloads": 116
     },
     {
       "id": 1846331,
       "name": "Enchanting Assistant",
       "slug": "enchanting-assistant",
       "url": "https://www.curseforge.com/wow/addons/enchanting-assistant",
-      "downloads": 186
+      "downloads": 187
     },
     {
       "id": 1838346,
@@ -61,7 +61,7 @@
       "name": "Gold Rush",
       "slug": "gold-rush",
       "url": "https://www.curseforge.com/wow/addons/gold-rush",
-      "downloads": 112
+      "downloads": 113
     },
     {
       "id": 1844482,
@@ -75,14 +75,14 @@
       "name": "Leatherworking Assistant",
       "slug": "leatherworking-assistant",
       "url": "https://www.curseforge.com/wow/addons/leatherworking-assistant",
-      "downloads": 351
+      "downloads": 352
     },
     {
       "id": 1841934,
       "name": "Mining Assistant",
       "slug": "mining-assistant",
       "url": "https://www.curseforge.com/wow/addons/mining-assistant",
-      "downloads": 247
+      "downloads": 252
     },
     {
       "id": 1840846,
@@ -103,14 +103,14 @@
       "name": "Tailoring Assistant",
       "slug": "tailoring-assistant",
       "url": "https://www.curseforge.com/wow/addons/tailoring-assistant",
-      "downloads": 126
+      "downloads": 127
     },
     {
       "id": 1837728,
       "name": "Talent Path",
       "slug": "talent-path",
       "url": "https://www.curseforge.com/wow/addons/talent-path",
-      "downloads": 98
+      "downloads": 99
     }
   ]
 }
