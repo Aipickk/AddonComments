@@ -111,6 +111,13 @@
       "slug": "talent-path",
       "url": "https://www.curseforge.com/wow/addons/talent-path",
       "downloads": 144
+    },
+    {
+      "id": 1868429,
+      "name": "Raid Path",
+      "slug": "raid-path",
+      "url": "https://www.curseforge.com/wow/addons/raid-path",
+      "downloads": 0
     }
   ]
 }
