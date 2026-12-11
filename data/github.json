@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-11T02:11:39+00:00",
-  "lastChange": "2026-12-10T17:58:37+00:00",
+  "checkedAt": "2026-12-11T23:31:20+00:00",
+  "lastChange": "2026-12-11T23:31:20+00:00",
   "repos": {
     "AlchemyAssistant": {
       "url": "https://github.com/Aipickk/AlchemyAssistant",
@@ -59,6 +59,11 @@
     },
     "MiningAssistant": {
       "url": "https://github.com/Aipickk/MiningAssistant",
+      "issues": [],
+      "comments": []
+    },
+    "RaidPath": {
+      "url": "https://github.com/Aipickk/RaidPath",
       "issues": [],
       "comments": []
     },
