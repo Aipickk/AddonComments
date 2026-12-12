@@ -5,7 +5,7 @@
       "name": "Alchemy Assistant",
       "slug": "alchemy-assistant",
       "url": "https://www.curseforge.com/wow/addons/alchemy-assistant",
-      "downloads": 150,
+      "downloads": 154,
       "commentCount": 0,
       "comments": []
     },
@@ -14,7 +14,7 @@
       "name": "Battle Ready Forever",
       "slug": "hunter-ready",
       "url": "https://www.curseforge.com/wow/addons/hunter-ready",
-      "downloads": 113,
+      "downloads": 115,
       "commentCount": 0,
       "comments": []
     },
@@ -23,7 +23,7 @@
       "name": "Blacksmithing Assistant",
       "slug": "blacksmithing-assistant",
       "url": "https://www.curseforge.com/wow/addons/blacksmithing-assistant",
-      "downloads": 249,
+      "downloads": 252,
       "commentCount": 0,
       "comments": []
     },
@@ -32,7 +32,7 @@
       "name": "Cooking Assistant",
       "slug": "cooking-assistant",
       "url": "https://www.curseforge.com/wow/addons/cooking-assistant",
-      "downloads": 225,
+      "downloads": 229,
       "commentCount": 0,
       "comments": []
     },
@@ -41,8 +41,8 @@
       "name": "Enchanting Assistant",
       "slug": "enchanting-assistant",
       "url": "https://www.curseforge.com/wow/addons/enchanting-assistant",
-      "downloads": 501,
-      "commentCount": 1,
+      "downloads": 504,
+      "commentCount": 2,
       "comments": [
         {
           "id": 100112321,
@@ -59,6 +59,32 @@
             "isEarlyAccessAuthor": false
           },
           "datePosted": 1797083501187.954,
+          "replies": [
+            {
+              "id": 100113183,
+              "text": "@75338 Not yet: Enchanting Assistant shows where to get each material (vendor, drop, gathering, Auction House) but doesn't read Auction House prices. Good idea though, I'm adding it to my to-do list. Thanks for the feedback!",
+              "body": "<p>@75338 Not yet: Enchanting Assistant shows where to get each material (vendor, drop, gathering, Auction House) but doesn't read Auction House prices. Good idea though, I'm adding it to my to-do list. Thanks for the feedback!</p>",
+              "renderedHtml": "<p>@75338 Not yet: Enchanting Assistant shows where to get each material (vendor, drop, gathering, Auction House) but doesn't read Auction House prices. Good idea though, I'm adding it to my to-do list. Thanks for the feedback!</p>",
+              "bodyType": 1,
+              "projectId": 1846331,
+              "author": {
+                "username": "user_87ivjza6ix1jxmko",
+                "id": 114633211,
+                "twitchAvatarUrl": "https://media.forgecdn.net/avatars/2265/824/639318983414163474.jpeg",
+                "displayName": "Aipickk",
+                "userTierInfo": {
+                  "tierLevel": 0,
+                  "downloadsThreshold": 0
+                },
+                "isEarlyAccessAuthor": false
+              },
+              "datePosted": 1797094069927.373,
+              "parentId": 100112321,
+              "replyCommentId": 100112321,
+              "status": 1,
+              "isPinned": false
+            }
+          ],
           "status": 1,
           "isPinned": false
         }
@@ -69,7 +95,7 @@
       "name": "Engineering Assistant",
       "slug": "engineering-assistant",
       "url": "https://www.curseforge.com/wow/addons/engineering-assistant",
-      "downloads": 284,
+      "downloads": 287,
       "commentCount": 0,
       "comments": []
     },
@@ -78,7 +104,7 @@
       "name": "First Aid Assistant",
       "slug": "first-aid-assistant",
       "url": "https://www.curseforge.com/wow/addons/first-aid-assistant",
-      "downloads": 192,
+      "downloads": 195,
       "commentCount": 0,
       "comments": []
     },
@@ -87,7 +113,7 @@
       "name": "Fishing Assistant",
       "slug": "fishing-assistant",
       "url": "https://www.curseforge.com/wow/addons/fishing-assistant",
-      "downloads": 174,
+      "downloads": 176,
       "commentCount": 0,
       "comments": []
     },
@@ -96,7 +122,7 @@
       "name": "Gold Rush",
       "slug": "gold-rush",
       "url": "https://www.curseforge.com/wow/addons/gold-rush",
-      "downloads": 197,
+      "downloads": 198,
       "commentCount": 0,
       "comments": []
     },
@@ -105,7 +131,7 @@
       "name": "Herbalism Assistant",
       "slug": "herbalism-assistant",
       "url": "https://www.curseforge.com/wow/addons/herbalism-assistant",
-      "downloads": 234,
+      "downloads": 236,
       "commentCount": 0,
       "comments": []
     },
@@ -114,7 +140,7 @@
       "name": "Leatherworking Assistant",
       "slug": "leatherworking-assistant",
       "url": "https://www.curseforge.com/wow/addons/leatherworking-assistant",
-      "downloads": 586,
+      "downloads": 589,
       "commentCount": 0,
       "comments": []
     },
@@ -123,7 +149,7 @@
       "name": "Mining Assistant",
       "slug": "mining-assistant",
       "url": "https://www.curseforge.com/wow/addons/mining-assistant",
-      "downloads": 495,
+      "downloads": 501,
       "commentCount": 0,
       "comments": []
     },
@@ -159,7 +185,7 @@
       "name": "Tailoring Assistant",
       "slug": "tailoring-assistant",
       "url": "https://www.curseforge.com/wow/addons/tailoring-assistant",
-      "downloads": 294,
+      "downloads": 300,
       "commentCount": 0,
       "comments": []
     },
