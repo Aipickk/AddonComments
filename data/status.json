@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-13T16:30:12+00:00",
-  "lastChange": "2026-12-13T16:30:12+00:00",
+  "checkedAt": "2026-12-13T18:18:49+00:00",
+  "lastChange": "2026-12-13T18:18:49+00:00",
   "errors": [
     "last-breath-hardcore: not public yet (404)",
     "profession-path-forever: not public yet (404)"
@@ -8,7 +8,7 @@
   "projects": {
     "alchemy-assistant": {
       "comments": 0,
-      "downloads": 178
+      "downloads": 179
     },
     "hunter-ready": {
       "comments": 0,
@@ -16,7 +16,7 @@
     },
     "blacksmithing-assistant": {
       "comments": 0,
-      "downloads": 278
+      "downloads": 280
     },
     "cooking-assistant": {
       "comments": 0,
@@ -24,7 +24,7 @@
     },
     "enchanting-assistant": {
       "comments": 3,
-      "downloads": 625
+      "downloads": 632
     },
     "engineering-assistant": {
       "comments": 0,
@@ -40,19 +40,19 @@
     },
     "gold-rush": {
       "comments": 0,
-      "downloads": 206
+      "downloads": 207
     },
     "herbalism-assistant": {
       "comments": 0,
-      "downloads": 254
+      "downloads": 256
     },
     "leatherworking-assistant": {
       "comments": 0,
-      "downloads": 624
+      "downloads": 625
     },
     "mining-assistant": {
       "comments": 0,
-      "downloads": 544
+      "downloads": 548
     },
     "raid-path": {
       "comments": 0,
@@ -60,15 +60,15 @@
     },
     "skinning-assistant": {
       "comments": 0,
-      "downloads": 420
+      "downloads": 421
     },
     "step-by-step": {
       "comments": 0,
-      "downloads": 45
+      "downloads": 46
     },
     "tailoring-assistant": {
       "comments": 0,
-      "downloads": 329
+      "downloads": 331
     },
     "talent-path": {
       "comments": 0,
