@@ -38,5 +38,8 @@ jobs:
             echo "Nothing to commit"
           else
             git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -m "Update comments"
+            # Someone may have pushed while the relevé ran (instructions,
+            # project list): take their commits first, then push.
+            git pull --rebase origin main
             git push
           fi
