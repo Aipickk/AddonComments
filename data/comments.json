@@ -5,7 +5,7 @@
       "name": "Alchemy Assistant",
       "slug": "alchemy-assistant",
       "url": "https://www.curseforge.com/wow/addons/alchemy-assistant",
-      "downloads": 159,
+      "downloads": 161,
       "commentCount": 0,
       "comments": []
     },
@@ -23,7 +23,7 @@
       "name": "Blacksmithing Assistant",
       "slug": "blacksmithing-assistant",
       "url": "https://www.curseforge.com/wow/addons/blacksmithing-assistant",
-      "downloads": 257,
+      "downloads": 262,
       "commentCount": 0,
       "comments": []
     },
@@ -32,7 +32,7 @@
       "name": "Cooking Assistant",
       "slug": "cooking-assistant",
       "url": "https://www.curseforge.com/wow/addons/cooking-assistant",
-      "downloads": 231,
+      "downloads": 232,
       "commentCount": 0,
       "comments": []
     },
@@ -41,8 +41,8 @@
       "name": "Enchanting Assistant",
       "slug": "enchanting-assistant",
       "url": "https://www.curseforge.com/wow/addons/enchanting-assistant",
-      "downloads": 526,
-      "commentCount": 2,
+      "downloads": 551,
+      "commentCount": 3,
       "comments": [
         {
           "id": 100112321,
@@ -83,6 +83,30 @@
               "replyCommentId": 100112321,
               "status": 1,
               "isPinned": false
+            },
+            {
+              "id": 100115491,
+              "text": "@75338 Update: it's done! Version 1.3.0 is out and now shows the Auction House price of each missing material, with the total for your current step and for the whole shopping list. Prices come from your own AH searches, from Gold Rush if you use it (full scans), or from Auctionator/TSM. Hover a material to see the unit price and how old it is. Thanks again for the idea, and let me know how it works for you!",
+              "body": "<p>@75338 Update: it's done! Version 1.3.0 is out and now shows the Auction House price of each missing material, with the total for your current step and for the whole shopping list. Prices come from your own AH searches, from Gold Rush if you use it (full scans), or from Auctionator/TSM. Hover a material to see the unit price and how old it is. Thanks again for the idea, and let me know how it works for you!</p>",
+              "renderedHtml": "<p>@75338 Update: it's done! Version 1.3.0 is out and now shows the Auction House price of each missing material, with the total for your current step and for the whole shopping list. Prices come from your own AH searches, from Gold Rush if you use it (full scans), or from Auctionator/TSM. Hover a material to see the unit price and how old it is. Thanks again for the idea, and let me know how it works for you!</p>",
+              "bodyType": 1,
+              "projectId": 1846331,
+              "author": {
+                "username": "user_87ivjza6ix1jxmko",
+                "id": 114633211,
+                "twitchAvatarUrl": "https://media.forgecdn.net/avatars/2265/824/639318983414163474.jpeg",
+                "displayName": "Aipickk",
+                "userTierInfo": {
+                  "tierLevel": 0,
+                  "downloadsThreshold": 0
+                },
+                "isEarlyAccessAuthor": false
+              },
+              "datePosted": 1797119433978.326,
+              "parentId": 100112321,
+              "replyCommentId": 100112321,
+              "status": 1,
+              "isPinned": false
             }
           ],
           "status": 1,
@@ -95,7 +119,7 @@
       "name": "Engineering Assistant",
       "slug": "engineering-assistant",
       "url": "https://www.curseforge.com/wow/addons/engineering-assistant",
-      "downloads": 289,
+      "downloads": 291,
       "commentCount": 0,
       "comments": []
     },
@@ -113,7 +137,7 @@
       "name": "Fishing Assistant",
       "slug": "fishing-assistant",
       "url": "https://www.curseforge.com/wow/addons/fishing-assistant",
-      "downloads": 178,
+      "downloads": 179,
       "commentCount": 0,
       "comments": []
     },
@@ -122,7 +146,7 @@
       "name": "Gold Rush",
       "slug": "gold-rush",
       "url": "https://www.curseforge.com/wow/addons/gold-rush",
-      "downloads": 200,
+      "downloads": 203,
       "commentCount": 0,
       "comments": []
     },
@@ -131,7 +155,7 @@
       "name": "Herbalism Assistant",
       "slug": "herbalism-assistant",
       "url": "https://www.curseforge.com/wow/addons/herbalism-assistant",
-      "downloads": 241,
+      "downloads": 243,
       "commentCount": 0,
       "comments": []
     },
@@ -140,7 +164,7 @@
       "name": "Leatherworking Assistant",
       "slug": "leatherworking-assistant",
       "url": "https://www.curseforge.com/wow/addons/leatherworking-assistant",
-      "downloads": 601,
+      "downloads": 604,
       "commentCount": 0,
       "comments": []
     },
@@ -149,7 +173,7 @@
       "name": "Mining Assistant",
       "slug": "mining-assistant",
       "url": "https://www.curseforge.com/wow/addons/mining-assistant",
-      "downloads": 510,
+      "downloads": 518,
       "commentCount": 0,
       "comments": []
     },
@@ -167,7 +191,7 @@
       "name": "Skinning Assistant",
       "slug": "skinning-assistant",
       "url": "https://www.curseforge.com/wow/addons/skinning-assistant",
-      "downloads": 404,
+      "downloads": 409,
       "commentCount": 0,
       "comments": []
     },
@@ -185,7 +209,7 @@
       "name": "Tailoring Assistant",
       "slug": "tailoring-assistant",
       "url": "https://www.curseforge.com/wow/addons/tailoring-assistant",
-      "downloads": 311,
+      "downloads": 314,
       "commentCount": 0,
       "comments": []
     },
