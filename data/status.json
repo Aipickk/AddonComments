@@ -1,78 +1,83 @@
 {
-  "checkedAt": "2026-12-14T06:25:23+00:00",
-  "lastChange": "2026-12-14T06:25:23+00:00",
-  "errors": [
-    "last-breath-hardcore: not public yet (404)",
-    "profession-path-forever: not public yet (404)"
-  ],
+  "checkedAt": "2026-12-14T09:53:50+00:00",
+  "lastChange": "2026-12-14T09:53:50+00:00",
+  "errors": [],
   "projects": {
     "alchemy-assistant": {
       "comments": 0,
-      "downloads": 184
+      "downloads": 193
     },
     "hunter-ready": {
       "comments": 0,
-      "downloads": 118
+      "downloads": 124
     },
     "blacksmithing-assistant": {
       "comments": 0,
-      "downloads": 292
+      "downloads": 301
     },
     "cooking-assistant": {
       "comments": 0,
-      "downloads": 240
+      "downloads": 252
     },
     "enchanting-assistant": {
       "comments": 3,
-      "downloads": 658
+      "downloads": 669
     },
     "engineering-assistant": {
       "comments": 0,
-      "downloads": 310
+      "downloads": 318
     },
     "first-aid-assistant": {
       "comments": 0,
-      "downloads": 203
+      "downloads": 210
     },
     "fishing-assistant": {
       "comments": 0,
-      "downloads": 184
+      "downloads": 193
     },
     "gold-rush": {
       "comments": 0,
-      "downloads": 213
+      "downloads": 220
     },
     "herbalism-assistant": {
       "comments": 0,
-      "downloads": 270
+      "downloads": 281
+    },
+    "last-breath-hardcore": {
+      "comments": 0,
+      "downloads": 6
     },
     "leatherworking-assistant": {
       "comments": 0,
-      "downloads": 637
+      "downloads": 650
     },
     "mining-assistant": {
       "comments": 0,
-      "downloads": 564
+      "downloads": 580
+    },
+    "profession-path-forever": {
+      "comments": 0,
+      "downloads": 8
     },
     "raid-path": {
       "comments": 0,
-      "downloads": 15
+      "downloads": 17
     },
     "skinning-assistant": {
       "comments": 0,
-      "downloads": 427
+      "downloads": 440
     },
     "step-by-step": {
       "comments": 0,
-      "downloads": 47
+      "downloads": 55
     },
     "tailoring-assistant": {
       "comments": 0,
-      "downloads": 344
+      "downloads": 357
     },
     "talent-path": {
       "comments": 0,
-      "downloads": 154
+      "downloads": 158
     }
   }
 }
