@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-15T05:07:03+00:00",
-  "lastChange": "2026-12-15T05:07:03+00:00",
+  "checkedAt": "2026-12-15T07:06:50+00:00",
+  "lastChange": "2026-12-15T07:06:50+00:00",
   "errors": [
     "reputation-path: not public yet (404)"
   ],
@@ -19,11 +19,11 @@
     },
     "cooking-assistant": {
       "comments": 0,
-      "downloads": 283
+      "downloads": 284
     },
     "enchanting-assistant": {
       "comments": 3,
-      "downloads": 704
+      "downloads": 705
     },
     "engineering-assistant": {
       "comments": 0,
@@ -39,11 +39,11 @@
     },
     "gold-rush": {
       "comments": 0,
-      "downloads": 268
+      "downloads": 270
     },
     "herbalism-assistant": {
       "comments": 0,
-      "downloads": 353
+      "downloads": 359
     },
     "last-breath-hardcore": {
       "comments": 0,
@@ -51,11 +51,11 @@
     },
     "leatherworking-assistant": {
       "comments": 0,
-      "downloads": 734
+      "downloads": 738
     },
     "mining-assistant": {
       "comments": 0,
-      "downloads": 683
+      "downloads": 686
     },
     "profession-path-forever": {
       "comments": 0,
@@ -67,7 +67,7 @@
     },
     "skinning-assistant": {
       "comments": 0,
-      "downloads": 514
+      "downloads": 515
     },
     "step-by-step": {
       "comments": 0,
