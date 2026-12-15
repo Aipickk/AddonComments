@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-15T19:53:17+00:00",
-  "lastChange": "2026-12-15T19:53:17+00:00",
+  "checkedAt": "2026-12-15T21:37:12+00:00",
+  "lastChange": "2026-12-15T21:37:12+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
@@ -13,7 +13,7 @@
     },
     "blacksmithing-assistant": {
       "comments": 0,
-      "downloads": 386
+      "downloads": 387
     },
     "cooking-assistant": {
       "comments": 0,
@@ -21,11 +21,11 @@
     },
     "enchanting-assistant": {
       "comments": 3,
-      "downloads": 725
+      "downloads": 726
     },
     "engineering-assistant": {
       "comments": 0,
-      "downloads": 367
+      "downloads": 369
     },
     "first-aid-assistant": {
       "comments": 0,
@@ -37,11 +37,11 @@
     },
     "gold-rush": {
       "comments": 0,
-      "downloads": 286
+      "downloads": 287
     },
     "herbalism-assistant": {
       "comments": 0,
-      "downloads": 380
+      "downloads": 381
     },
     "last-breath-hardcore": {
       "comments": 0,
@@ -53,7 +53,7 @@
     },
     "mining-assistant": {
       "comments": 0,
-      "downloads": 704
+      "downloads": 705
     },
     "profession-path-forever": {
       "comments": 0,
@@ -77,7 +77,7 @@
     },
     "tailoring-assistant": {
       "comments": 0,
-      "downloads": 449
+      "downloads": 454
     },
     "talent-path": {
       "comments": 0,
