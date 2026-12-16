@@ -90,6 +90,13 @@ def api_download_counts(items, key):
                 p["downloads"] = int(mod["downloadCount"])
             if mod.get("name"):
                 p["name"] = mod["name"]
+            # A renamed project keeps its id but gets a new address: follow it.
+            # Un projet renommé garde son numéro mais change d'adresse : la suivre.
+            if mod.get("slug"):
+                p["slug"] = mod["slug"]
+            url = (mod.get("links") or {}).get("websiteUrl")
+            if url:
+                p["url"] = url
         except Exception as e:  # noqa: BLE001
             # Never print the key: only the project and the error.
             errors.append(f'{p.get("slug")}: CurseForge API {getattr(e, "code", "") or type(e).__name__}')
