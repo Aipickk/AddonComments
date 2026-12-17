@@ -5,7 +5,7 @@
       "name": "Alchemy Assistant",
       "slug": "alchemy-assistant",
       "url": "https://www.curseforge.com/wow/addons/alchemy-assistant",
-      "downloads": 295
+      "downloads": 299
     },
     {
       "id": 1837829,
@@ -19,7 +19,7 @@
       "name": "Blacksmithing Assistant",
       "slug": "blacksmithing-assistant",
       "url": "https://www.curseforge.com/wow/addons/blacksmithing-assistant",
-      "downloads": 424
+      "downloads": 425
     },
     {
       "id": 1839759,
@@ -33,7 +33,7 @@
       "name": "Enchanting Assistant",
       "slug": "enchanting-assistant",
       "url": "https://www.curseforge.com/wow/addons/enchanting-assistant",
-      "downloads": 775
+      "downloads": 777
     },
     {
       "id": 1838346,
@@ -82,7 +82,7 @@
       "name": "Leatherworking Assistant",
       "slug": "leatherworking-assistant",
       "url": "https://www.curseforge.com/wow/addons/leatherworking-assistant",
-      "downloads": 783
+      "downloads": 784
     },
     {
       "id": 1841934,
@@ -138,7 +138,7 @@
       "name": "Talent Path",
       "slug": "talent-path",
       "url": "https://www.curseforge.com/wow/addons/talent-path",
-      "downloads": 200
+      "downloads": 201
     }
   ]
 }
