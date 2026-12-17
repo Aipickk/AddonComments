@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-17T11:03:14+00:00",
-  "lastChange": "2026-12-17T11:03:14+00:00",
+  "checkedAt": "2026-12-17T11:59:13+00:00",
+  "lastChange": "2026-12-17T11:59:13+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
       "comments": 0,
-      "downloads": 284
+      "downloads": 285
     },
     "battle-ready-forever": {
       "comments": 0,
@@ -13,7 +13,7 @@
     },
     "blacksmithing-assistant": {
       "comments": 0,
-      "downloads": 419
+      "downloads": 420
     },
     "cooking-assistant": {
       "comments": 0,
@@ -33,11 +33,11 @@
     },
     "fishing-assistant": {
       "comments": 0,
-      "downloads": 230
+      "downloads": 231
     },
     "gold-rush": {
       "comments": 0,
-      "downloads": 322
+      "downloads": 323
     },
     "herbalism-assistant": {
       "comments": 0,
@@ -53,11 +53,11 @@
     },
     "mining-assistant": {
       "comments": 0,
-      "downloads": 750
+      "downloads": 751
     },
     "profession-path-forever": {
       "comments": 0,
-      "downloads": 36
+      "downloads": 38
     },
     "raid-path": {
       "comments": 0,
