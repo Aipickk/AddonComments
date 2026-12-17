@@ -5,7 +5,7 @@
       "name": "Alchemy Assistant",
       "slug": "alchemy-assistant",
       "url": "https://www.curseforge.com/wow/addons/alchemy-assistant",
-      "downloads": 299
+      "downloads": 303
     },
     {
       "id": 1837829,
@@ -33,14 +33,14 @@
       "name": "Enchanting Assistant",
       "slug": "enchanting-assistant",
       "url": "https://www.curseforge.com/wow/addons/enchanting-assistant",
-      "downloads": 777
+      "downloads": 778
     },
     {
       "id": 1838346,
       "name": "Engineering Assistant",
       "slug": "engineering-assistant",
       "url": "https://www.curseforge.com/wow/addons/engineering-assistant",
-      "downloads": 397
+      "downloads": 398
     },
     {
       "id": 1840096,
@@ -75,21 +75,21 @@
       "name": "Last Breath Hardcore",
       "slug": "last-breath-hardcore",
       "url": "https://www.curseforge.com/wow/addons/last-breath-hardcore",
-      "downloads": 12
+      "downloads": 13
     },
     {
       "id": 1837678,
       "name": "Leatherworking Assistant",
       "slug": "leatherworking-assistant",
       "url": "https://www.curseforge.com/wow/addons/leatherworking-assistant",
-      "downloads": 784
+      "downloads": 786
     },
     {
       "id": 1841934,
       "name": "Mining Assistant",
       "slug": "mining-assistant",
       "url": "https://www.curseforge.com/wow/addons/mining-assistant",
-      "downloads": 759
+      "downloads": 761
     },
     {
       "id": 1872207,
@@ -103,14 +103,14 @@
       "name": "Raid Path",
       "slug": "raid-path",
       "url": "https://www.curseforge.com/wow/addons/raid-path",
-      "downloads": 28
+      "downloads": 30
     },
     {
       "id": 1875424,
       "name": "Reputation Path",
       "slug": "reputation-path",
       "url": "https://www.curseforge.com/wow/addons/reputation-path",
-      "downloads": 11
+      "downloads": 12
     },
     {
       "id": 1840846,
@@ -131,14 +131,14 @@
       "name": "Tailoring Assistant",
       "slug": "tailoring-assistant",
       "url": "https://www.curseforge.com/wow/addons/tailoring-assistant",
-      "downloads": 492
+      "downloads": 493
     },
     {
       "id": 1837728,
       "name": "Talent Path",
       "slug": "talent-path",
       "url": "https://www.curseforge.com/wow/addons/talent-path",
-      "downloads": 201
+      "downloads": 203
     }
   ]
 }
