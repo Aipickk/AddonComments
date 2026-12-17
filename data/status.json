@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-17T15:06:56+00:00",
-  "lastChange": "2026-12-17T15:06:56+00:00",
+  "checkedAt": "2026-12-17T15:59:46+00:00",
+  "lastChange": "2026-12-17T15:59:46+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
@@ -21,7 +21,7 @@
     },
     "enchanting-assistant": {
       "comments": 3,
-      "downloads": 768
+      "downloads": 770
     },
     "engineering-assistant": {
       "comments": 0,
@@ -37,11 +37,11 @@
     },
     "gold-rush": {
       "comments": 0,
-      "downloads": 326
+      "downloads": 327
     },
     "herbalism-assistant": {
       "comments": 0,
-      "downloads": 424
+      "downloads": 425
     },
     "last-breath-hardcore": {
       "comments": 0,
@@ -53,11 +53,11 @@
     },
     "mining-assistant": {
       "comments": 0,
-      "downloads": 754
+      "downloads": 755
     },
     "profession-path-forever": {
       "comments": 0,
-      "downloads": 39
+      "downloads": 40
     },
     "raid-path": {
       "comments": 0,
@@ -69,7 +69,7 @@
     },
     "skinning-assistant": {
       "comments": 0,
-      "downloads": 545
+      "downloads": 546
     },
     "step-by-step": {
       "comments": 0,
