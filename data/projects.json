@@ -5,7 +5,7 @@
       "name": "Alchemy Assistant",
       "slug": "alchemy-assistant",
       "url": "https://www.curseforge.com/wow/addons/alchemy-assistant",
-      "downloads": 327
+      "downloads": 328
     },
     {
       "id": 1837829,
@@ -19,14 +19,14 @@
       "name": "Blacksmithing Assistant",
       "slug": "blacksmithing-assistant",
       "url": "https://www.curseforge.com/wow/addons/blacksmithing-assistant",
-      "downloads": 430
+      "downloads": 431
     },
     {
       "id": 1839759,
       "name": "Cooking Assistant",
       "slug": "cooking-assistant",
       "url": "https://www.curseforge.com/wow/addons/cooking-assistant",
-      "downloads": 310
+      "downloads": 312
     },
     {
       "id": 1846331,
@@ -40,7 +40,7 @@
       "name": "Engineering Assistant",
       "slug": "engineering-assistant",
       "url": "https://www.curseforge.com/wow/addons/engineering-assistant",
-      "downloads": 402
+      "downloads": 403
     },
     {
       "id": 1840096,
@@ -82,21 +82,21 @@
       "name": "Leatherworking Assistant",
       "slug": "leatherworking-assistant",
       "url": "https://www.curseforge.com/wow/addons/leatherworking-assistant",
-      "downloads": 793
+      "downloads": 794
     },
     {
       "id": 1841934,
       "name": "Mining Assistant",
       "slug": "mining-assistant",
       "url": "https://www.curseforge.com/wow/addons/mining-assistant",
-      "downloads": 769
+      "downloads": 771
     },
     {
       "id": 1872207,
       "name": "Profession Path Forever",
       "slug": "profession-path-forever",
       "url": "https://www.curseforge.com/wow/addons/profession-path-forever",
-      "downloads": 53
+      "downloads": 54
     },
     {
       "id": 1868429,
@@ -110,7 +110,7 @@
       "name": "Reputation Path",
       "slug": "reputation-path",
       "url": "https://www.curseforge.com/wow/addons/reputation-path",
-      "downloads": 15
+      "downloads": 16
     },
     {
       "id": 1840846,
@@ -138,7 +138,7 @@
       "name": "Talent Path",
       "slug": "talent-path",
       "url": "https://www.curseforge.com/wow/addons/talent-path",
-      "downloads": 208
+      "downloads": 209
     }
   ]
 }
