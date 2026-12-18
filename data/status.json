@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-18T01:29:01+00:00",
-  "lastChange": "2026-12-18T01:29:01+00:00",
+  "checkedAt": "2026-12-18T03:08:21+00:00",
+  "lastChange": "2026-12-18T03:08:21+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
       "comments": 0,
-      "downloads": 308
+      "downloads": 309
     },
     "battle-ready-forever": {
       "comments": 0,
@@ -13,7 +13,7 @@
     },
     "blacksmithing-assistant": {
       "comments": 0,
-      "downloads": 425
+      "downloads": 426
     },
     "cooking-assistant": {
       "comments": 0,
@@ -21,7 +21,7 @@
     },
     "enchanting-assistant": {
       "comments": 3,
-      "downloads": 779
+      "downloads": 781
     },
     "engineering-assistant": {
       "comments": 0,
@@ -29,7 +29,7 @@
     },
     "first-aid-assistant": {
       "comments": 0,
-      "downloads": 263
+      "downloads": 264
     },
     "fishing-assistant": {
       "comments": 0,
@@ -41,47 +41,47 @@
     },
     "herbalism-assistant": {
       "comments": 0,
-      "downloads": 433
+      "downloads": 434
     },
     "last-breath-hardcore": {
       "comments": 0,
-      "downloads": 13
+      "downloads": 15
     },
     "leatherworking-assistant": {
       "comments": 0,
-      "downloads": 790
+      "downloads": 791
     },
     "mining-assistant": {
       "comments": 0,
-      "downloads": 762
+      "downloads": 764
     },
     "profession-path-forever": {
       "comments": 0,
-      "downloads": 46
+      "downloads": 47
     },
     "raid-path": {
       "comments": 0,
-      "downloads": 31
+      "downloads": 34
     },
     "reputation-path": {
       "comments": 0,
-      "downloads": 13
+      "downloads": 15
     },
     "skinning-assistant": {
       "comments": 0,
-      "downloads": 558
+      "downloads": 559
     },
     "step-by-step": {
       "comments": 0,
-      "downloads": 69
+      "downloads": 72
     },
     "tailoring-assistant": {
       "comments": 0,
-      "downloads": 495
+      "downloads": 498
     },
     "talent-path": {
       "comments": 0,
-      "downloads": 204
+      "downloads": 206
     }
   }
 }
