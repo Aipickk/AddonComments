@@ -5,7 +5,7 @@
       "name": "Alchemy Assistant",
       "slug": "alchemy-assistant",
       "url": "https://www.curseforge.com/wow/addons/alchemy-assistant",
-      "downloads": 350
+      "downloads": 351
     },
     {
       "id": 1837829,
@@ -89,7 +89,7 @@
       "name": "Mining Assistant",
       "slug": "mining-assistant",
       "url": "https://www.curseforge.com/wow/addons/mining-assistant",
-      "downloads": 785
+      "downloads": 787
     },
     {
       "id": 1872207,
@@ -103,42 +103,42 @@
       "name": "Raid Path",
       "slug": "raid-path",
       "url": "https://www.curseforge.com/wow/addons/raid-path",
-      "downloads": 39
+      "downloads": 40
     },
     {
       "id": 1875424,
       "name": "Reputation Path",
       "slug": "reputation-path",
       "url": "https://www.curseforge.com/wow/addons/reputation-path",
-      "downloads": 19
+      "downloads": 20
     },
     {
       "id": 1840846,
       "name": "Skinning Assistant",
       "slug": "skinning-assistant",
       "url": "https://www.curseforge.com/wow/addons/skinning-assistant",
-      "downloads": 571
+      "downloads": 572
     },
     {
       "id": 1842219,
       "name": "Step By Step",
       "slug": "step-by-step",
       "url": "https://www.curseforge.com/wow/addons/step-by-step",
-      "downloads": 72
+      "downloads": 73
     },
     {
       "id": 1845423,
       "name": "Tailoring Assistant",
       "slug": "tailoring-assistant",
       "url": "https://www.curseforge.com/wow/addons/tailoring-assistant",
-      "downloads": 514
+      "downloads": 515
     },
     {
       "id": 1837728,
       "name": "Talent Path",
       "slug": "talent-path",
       "url": "https://www.curseforge.com/wow/addons/talent-path",
-      "downloads": 213
+      "downloads": 215
     }
   ]
 }
