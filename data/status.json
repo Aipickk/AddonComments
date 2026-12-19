@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-19T17:50:23+00:00",
-  "lastChange": "2026-12-19T17:50:23+00:00",
+  "checkedAt": "2026-12-19T19:02:51+00:00",
+  "lastChange": "2026-12-19T19:02:51+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
@@ -17,7 +17,7 @@
     },
     "cooking-assistant": {
       "comments": 0,
-      "downloads": 314
+      "downloads": 315
     },
     "enchanting-assistant": {
       "comments": 3,
@@ -33,11 +33,11 @@
     },
     "fishing-assistant": {
       "comments": 0,
-      "downloads": 239
+      "downloads": 240
     },
     "gold-rush": {
       "comments": 0,
-      "downloads": 344
+      "downloads": 345
     },
     "herbalism-assistant": {
       "comments": 0,
@@ -53,7 +53,7 @@
     },
     "mining-assistant": {
       "comments": 0,
-      "downloads": 790
+      "downloads": 791
     },
     "profession-path-forever": {
       "comments": 0,
@@ -69,7 +69,7 @@
     },
     "skinning-assistant": {
       "comments": 0,
-      "downloads": 574
+      "downloads": 575
     },
     "step-by-step": {
       "comments": 0,
