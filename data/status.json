@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-23T21:02:50+00:00",
-  "lastChange": "2026-12-23T21:02:50+00:00",
+  "checkedAt": "2026-12-23T21:59:52+00:00",
+  "lastChange": "2026-12-23T21:59:52+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
@@ -13,7 +13,7 @@
     },
     "blacksmithing-assistant": {
       "comments": 0,
-      "downloads": 497
+      "downloads": 498
     },
     "cooking-assistant": {
       "comments": 0,
@@ -41,7 +41,7 @@
     },
     "herbalism-assistant": {
       "comments": 0,
-      "downloads": 505
+      "downloads": 506
     },
     "last-breath-hardcore": {
       "comments": 0,
