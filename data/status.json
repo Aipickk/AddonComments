@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-25T17:56:17+00:00",
-  "lastChange": "2026-12-25T17:56:17+00:00",
+  "checkedAt": "2026-12-25T19:10:57+00:00",
+  "lastChange": "2026-12-25T19:10:57+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
@@ -13,7 +13,7 @@
     },
     "blacksmithing-assistant": {
       "comments": 0,
-      "downloads": 513
+      "downloads": 514
     },
     "cooking-assistant": {
       "comments": 0,
@@ -21,7 +21,7 @@
     },
     "enchanting-assistant": {
       "comments": 3,
-      "downloads": 900
+      "downloads": 903
     },
     "engineering-assistant": {
       "comments": 0,
@@ -53,11 +53,11 @@
     },
     "mining-assistant": {
       "comments": 0,
-      "downloads": 885
+      "downloads": 886
     },
     "profession-path-forever": {
       "comments": 0,
-      "downloads": 123
+      "downloads": 124
     },
     "raid-path": {
       "comments": 0,
@@ -65,7 +65,7 @@
     },
     "reputation-path": {
       "comments": 0,
-      "downloads": 32
+      "downloads": 33
     },
     "skinning-assistant": {
       "comments": 0,
