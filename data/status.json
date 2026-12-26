@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-26T16:57:24+00:00",
-  "lastChange": "2026-12-26T16:57:24+00:00",
+  "checkedAt": "2026-12-26T17:52:50+00:00",
+  "lastChange": "2026-12-26T17:52:50+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
@@ -69,7 +69,7 @@
     },
     "skinning-assistant": {
       "comments": 0,
-      "downloads": 621
+      "downloads": 622
     },
     "step-by-step": {
       "comments": 0,
