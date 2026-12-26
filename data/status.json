@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-26T13:15:23+00:00",
-  "lastChange": "2026-12-26T13:15:23+00:00",
+  "checkedAt": "2026-12-26T13:59:10+00:00",
+  "lastChange": "2026-12-26T13:59:10+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
@@ -21,7 +21,7 @@
     },
     "enchanting-assistant": {
       "comments": 3,
-      "downloads": 906
+      "downloads": 907
     },
     "engineering-assistant": {
       "comments": 0,
@@ -41,7 +41,7 @@
     },
     "herbalism-assistant": {
       "comments": 0,
-      "downloads": 517
+      "downloads": 518
     },
     "last-breath-hardcore": {
       "comments": 0,
@@ -77,7 +77,7 @@
     },
     "tailoring-assistant": {
       "comments": 0,
-      "downloads": 596
+      "downloads": 597
     },
     "talent-path": {
       "comments": 0,
