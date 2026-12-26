@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-26T07:27:32+00:00",
-  "lastChange": "2026-12-26T07:27:32+00:00",
+  "checkedAt": "2026-12-26T09:01:51+00:00",
+  "lastChange": "2026-12-26T09:01:51+00:00",
   "errors": [],
   "projects": {
     "alchemy-assistant": {
@@ -25,7 +25,7 @@
     },
     "engineering-assistant": {
       "comments": 0,
-      "downloads": 443
+      "downloads": 444
     },
     "first-aid-assistant": {
       "comments": 0,
@@ -41,7 +41,7 @@
     },
     "herbalism-assistant": {
       "comments": 0,
-      "downloads": 514
+      "downloads": 516
     },
     "last-breath-hardcore": {
       "comments": 0,
@@ -53,7 +53,7 @@
     },
     "mining-assistant": {
       "comments": 0,
-      "downloads": 893
+      "downloads": 896
     },
     "profession-path-forever": {
       "comments": 0,
@@ -65,11 +65,11 @@
     },
     "reputation-path": {
       "comments": 0,
-      "downloads": 34
+      "downloads": 36
     },
     "skinning-assistant": {
       "comments": 0,
-      "downloads": 617
+      "downloads": 618
     },
     "step-by-step": {
       "comments": 0,
@@ -77,7 +77,7 @@
     },
     "tailoring-assistant": {
       "comments": 0,
-      "downloads": 595
+      "downloads": 596
     },
     "talent-path": {
       "comments": 0,
